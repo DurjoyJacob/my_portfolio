@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #12141c;
+  color: #f1f3f4;
+}
+
+/* Visible keyboard focus everywhere -- never suppressed */
+:focus-visible {
+  outline: 2px solid #5eead4;
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+::selection {
+  background: #5eead4;
+  color: #12141c;
+}
+
+/* Thin custom scrollbar to match the HUD feel */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #12141c;
+}
+::-webkit-scrollbar-thumb {
+  background: #252a3b;
+  border-radius: 8px;
+  border: 2px solid #12141c;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #2dd4bf;
+}
+
+.text-glow {
+  text-shadow: 0 0 18px rgba(94, 234, 212, 0.45);
+}
+
+.panel-border {
+  border: 1px solid rgba(94, 234, 212, 0.14);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
